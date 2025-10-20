@@ -1,0 +1,14 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #bf4080;
+  border: 1px solid #bf4080;
+  padding: 32px;
+  border-radius: 10px;
+  .list-nav {
+    li {
+      display: flex;
+    }
+  }
+}
